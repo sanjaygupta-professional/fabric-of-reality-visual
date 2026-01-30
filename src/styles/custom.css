@@ -1,0 +1,228 @@
+/* The Fabric of Reality - Custom Styles */
+/* Color palette based on the Four Strands */
+
+:root {
+  /* Four Strands Colors */
+  --quantum-physics: #e3f2fd;      /* Light blue */
+  --quantum-physics-dark: #2196f3;
+  --epistemology: #fff3e0;          /* Light orange */
+  --epistemology-dark: #ff9800;
+  --computation: #e8f5e9;           /* Light green */
+  --computation-dark: #4caf50;
+  --evolution: #f3e5f5;             /* Light purple */
+  --evolution-dark: #9c27b0;
+
+  /* Semantic Colors */
+  --warning-paradox: #ffcdd2;       /* Light red */
+  --warning-paradox-dark: #f44336;
+  --key-insight: #fff9c4;           /* Light yellow */
+  --key-insight-dark: #ffc107;
+
+  /* Starlight overrides */
+  --sl-color-accent: #2196f3;
+  --sl-color-accent-low: #e3f2fd;
+  --sl-color-accent-high: #1976d2;
+}
+
+/* Dark mode adjustments */
+:root[data-theme='dark'] {
+  --quantum-physics: #1a237e;
+  --epistemology: #e65100;
+  --computation: #1b5e20;
+  --evolution: #4a148c;
+}
+
+/* Mermaid diagram container styling */
+.mermaid {
+  background: var(--sl-color-bg);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+/* Callout/admonition styling for the Four Strands */
+.strand-quantum {
+  background: var(--quantum-physics);
+  border-left: 4px solid var(--quantum-physics-dark);
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 0 8px 8px 0;
+}
+
+.strand-epistemology {
+  background: var(--epistemology);
+  border-left: 4px solid var(--epistemology-dark);
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 0 8px 8px 0;
+}
+
+.strand-computation {
+  background: var(--computation);
+  border-left: 4px solid var(--computation-dark);
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 0 8px 8px 0;
+}
+
+.strand-evolution {
+  background: var(--evolution);
+  border-left: 4px solid var(--evolution-dark);
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Key insight callout */
+.key-insight {
+  background: var(--key-insight);
+  border-left: 4px solid var(--key-insight-dark);
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Warning/paradox callout */
+.paradox-warning {
+  background: var(--warning-paradox);
+  border-left: 4px solid var(--warning-paradox-dark);
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Quote styling for Deutsch's key statements */
+blockquote {
+  border-left: 4px solid var(--sl-color-accent);
+  background: var(--sl-color-bg-sidebar);
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  border-radius: 0 8px 8px 0;
+  font-style: italic;
+}
+
+blockquote cite {
+  display: block;
+  margin-top: 0.5rem;
+  font-style: normal;
+  font-weight: 600;
+  color: var(--sl-color-text-accent);
+}
+
+/* Chapter header styling */
+.chapter-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--sl-color-accent-low);
+}
+
+/* Terminology definitions */
+.terminology {
+  background: var(--sl-color-bg-sidebar);
+  padding: 1rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+.terminology dt {
+  font-weight: bold;
+  color: var(--sl-color-accent);
+}
+
+.terminology dd {
+  margin-left: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Navigation between chapters */
+.chapter-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--sl-color-gray-5);
+}
+
+/* Related concepts badges */
+.concept-badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  margin: 0.25rem;
+}
+
+.concept-badge.quantum {
+  background: var(--quantum-physics);
+  color: var(--quantum-physics-dark);
+}
+
+.concept-badge.epistemology {
+  background: var(--epistemology);
+  color: var(--epistemology-dark);
+}
+
+.concept-badge.computation {
+  background: var(--computation);
+  color: var(--computation-dark);
+}
+
+.concept-badge.evolution {
+  background: var(--evolution);
+  color: var(--evolution-dark);
+}
+
+/* Learning path progress indicator */
+.learning-path-progress {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.learning-path-progress .step {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--sl-color-gray-5);
+  color: var(--sl-color-text);
+  font-weight: bold;
+}
+
+.learning-path-progress .step.completed {
+  background: var(--computation-dark);
+  color: white;
+}
+
+.learning-path-progress .step.current {
+  background: var(--sl-color-accent);
+  color: white;
+}
+
+.learning-path-progress .connector {
+  flex: 1;
+  height: 2px;
+  background: var(--sl-color-gray-5);
+}
+
+.learning-path-progress .connector.completed {
+  background: var(--computation-dark);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .mermaid {
+    padding: 1rem;
+    overflow-x: auto;
+  }
+
+  .chapter-nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}

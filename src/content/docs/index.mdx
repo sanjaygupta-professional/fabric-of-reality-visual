@@ -1,0 +1,113 @@
+---
+title: The Fabric of Reality
+description: A Visual Learning Companion for David Deutsch's groundbreaking exploration of parallel universes and the unified structure of reality.
+template: splash
+hero:
+  tagline: Explore David Deutsch's unified worldview through interactive diagrams, concept maps, and guided learning paths.
+  image:
+    file: ../../assets/houston.webp
+  actions:
+    - text: Start Learning
+      link: /introduction/four-strands/
+      icon: right-arrow
+      variant: primary
+    - text: Browse Chapters
+      link: /chapters/01-theory-of-everything/overview/
+      icon: open-book
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## The Four Strands of Reality
+
+David Deutsch argues that four fundamental theories, taken together, explain the fabric of reality. This companion helps you understand and visualize how these strands interweave.
+
+<CardGrid>
+  <Card title="Quantum Physics" icon="star">
+    Hugh Everett's many-worlds interpretation reveals that reality consists of a vast multiverse of parallel universes.
+  </Card>
+  <Card title="Epistemology" icon="magnifier">
+    Karl Popper's theory of knowledge shows how we create explanations through conjecture and refutation.
+  </Card>
+  <Card title="Computation" icon="setting">
+    Alan Turing's theory of universal computation explains the nature and limits of what can be computed.
+  </Card>
+  <Card title="Evolution" icon="random">
+    Richard Dawkins's gene-centered view illuminates how knowledge is encoded and transmitted through replication.
+  </Card>
+</CardGrid>
+
+```mermaid
+flowchart TB
+    subgraph Reality["The Fabric of Reality"]
+        Q["🔵 Quantum Physics<br/>Many-Worlds"]
+        E["🟠 Epistemology<br/>Popper"]
+        C["🟢 Computation<br/>Turing"]
+        V["🟣 Evolution<br/>Dawkins"]
+    end
+
+    Q <--> E
+    Q <--> C
+    Q <--> V
+    E <--> C
+    E <--> V
+    C <--> V
+
+    style Q fill:#e3f2fd,stroke:#2196f3
+    style E fill:#fff3e0,stroke:#ff9800
+    style C fill:#e8f5e9,stroke:#4caf50
+    style V fill:#f3e5f5,stroke:#9c27b0
+```
+
+## Why This Companion?
+
+"The Fabric of Reality" (1997) is a dense, interconnected work that weaves together physics, philosophy, computation, and biology. This visual companion helps you:
+
+- **Visualize complex concepts** through Mermaid diagrams
+- **Trace connections** between the Four Strands across chapters
+- **Follow guided paths** based on your interests
+- **Build understanding** through structured progression
+
+## Guided Learning Paths
+
+<CardGrid>
+  <Card title="Foundations Path" icon="document">
+    Start here to build epistemological foundations. Covers Chapters 1, 3, and 4.
+
+    [Begin Foundations →](/paths/foundations/)
+  </Card>
+  <Card title="Quantum Reality Path" icon="star">
+    Explore the multiverse through quantum physics. Covers Chapters 2, 9, 11, and 12.
+
+    [Begin Quantum Reality →](/paths/quantum-reality/)
+  </Card>
+  <Card title="Computation Path" icon="laptop">
+    Understand universality and its implications. Covers Chapters 5, 6, and 9.
+
+    [Begin Computation →](/paths/computation/)
+  </Card>
+  <Card title="Synthesis Path" icon="puzzle">
+    See how everything comes together. Covers Chapters 13 and 14.
+
+    [Begin Synthesis →](/paths/synthesis/)
+  </Card>
+</CardGrid>
+
+## Book Overview
+
+| Part | Chapters | Theme |
+|------|----------|-------|
+| I: Foundations | 1-4 | Epistemology and reality |
+| II: Computation & Knowledge | 5-8 | VR, universality, evolution |
+| III: Quantum Reality | 9-12 | Quantum computation and time |
+| IV: Synthesis | 13-14 | The unified worldview |
+
+> "If there is a single motivation for the world-view set out in this book, it is that thanks largely to a succession of extraordinary scientific discoveries, we now possess some extremely deep theories about the structure of reality."
+>
+> — David Deutsch, Preface
+
+## About David Deutsch
+
+David Deutsch is a physicist at the University of Oxford, pioneer of quantum computation, and recipient of numerous awards including the Dirac Prize. "The Fabric of Reality" presents his vision of a unified understanding of reality through four fundamental theories.
+
+The book is dedicated to **Karl Popper**, **Hugh Everett**, **Alan Turing**, and **Richard Dawkins** — the originators of the Four Strands.
